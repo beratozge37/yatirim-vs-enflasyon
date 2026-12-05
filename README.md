@@ -1,6 +1,6 @@
-# Hangi Yatırım Enflasyonu Yendi? (Kasım 2021 - Kasım 2026)
+﻿# Hangi Yatırım Enflasyonu Yendi? (Kasım 2021 - Kasım 2026)
 
-![Reel getiri](charts/reel_getiri.png)
+![Reel getiri](charts/dashboard.png)
 
 | Araç | Nominal (100 TL) | Reel (100 TL) | Oynaklık % | En büyük düşüş % |
 |---|---|---|---|---|
